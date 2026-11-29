@@ -1,0 +1,78 @@
+{
+  "executed_in": "isolated JavaScript runtime, not Node.js or tablet",
+  "scope": "toy synthetic contract model and assertions; not production imports or real endpoint",
+  "results": [
+    {
+      "name": "F01 authorized narrow update and readback",
+      "status": "PASS"
+    },
+    {
+      "name": "F02 stale revision rejects without side effects",
+      "status": "PASS"
+    },
+    {
+      "name": "F03 uncertain commit reconciles by matching receipt",
+      "status": "PASS"
+    },
+    {
+      "name": "F04 mismatched receipt blocks duplicate/replay",
+      "status": "PASS"
+    },
+    {
+      "name": "F05 duplicate receipts rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "F06 HTTP 200 tool error not success",
+      "status": "PASS"
+    },
+    {
+      "name": "F07 missing structured result not success",
+      "status": "PASS"
+    },
+    {
+      "name": "F08 denied approval leaves document unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "F09 waiting on genuine approval",
+      "status": "PASS"
+    },
+    {
+      "name": "F10 revocation and authorization missing fail closed",
+      "status": "PASS"
+    },
+    {
+      "name": "F11 reserve boundary",
+      "status": "PASS"
+    },
+    {
+      "name": "F12 unknown budget and wrong model block",
+      "status": "PASS"
+    },
+    {
+      "name": "F13 failed attempt consumes synthetic quota",
+      "status": "PASS"
+    },
+    {
+      "name": "F14 exit zero without verified acceptance rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "F15 UTF-16 indices not code-point indices",
+      "status": "PASS"
+    },
+    {
+      "name": "F16 one and two continuous streams arithmetic",
+      "status": "PASS"
+    },
+    {
+      "name": "F17 denied approval preflight blocks",
+      "status": "PASS"
+    },
+    {
+      "name": "F18 negative budget input rejected",
+      "status": "PASS"
+    }
+  ]
+}

@@ -5,8 +5,8 @@ Status as of 2026-11-29. Phase numbers below are project phases; trial stages in
 | Phase | Status | Deliverables / exit criteria |
 |---|---|---|
 | 1. Research expansion | Collection target met | Historical archive and registry; formal saturation not claimed |
-| 2. Knowledge consolidation | Consolidation milestone prepared | Master report, README, evidence matrix, decision log, methodology, protocol and roadmap reviewed; historical files unchanged |
-| 3. Architecture and compatibility | Next, not executed | Read-only repo/transport audit, current policies, account readiness, supported clients, offline fixtures, device ceilings, baseline, no unresolved critical blocker |
+| 2. Knowledge consolidation | Consolidation milestone complete | Master report, README, evidence matrix, decision log, methodology, protocol and roadmap reviewed; historical files unchanged |
+| 3. Architecture and compatibility | In progress — [readiness audit](phase-3/READINESS.md) | Read-only repo/transport audit, current policies, account readiness, supported clients, offline fixtures, device ceilings, baseline, no unresolved critical blocker |
 | 4. Experimental validation | Pending | Matched screening and full evaluation with all attempts and integrity gates |
 | 5. Economic/productivity validation | Pending | Seven-day stability and 30-day representative cost/productivity evidence |
 | 6. Isolated integration | Pending | Candidate adapter/worker integration, regression and rollback drills, no production data |
@@ -25,3 +25,6 @@ Prior research recorded Dec 31 2026 expiry of Go DeepSeek retention agreement, F
 
 ## Stop/rollback
 Block on unauthorized scope, credentials or confidential data, approval denial, unsupported provider, quota exhaustion, critical acceptance failure, or unsafe device resource trend. Reconcile durable receipts before retry. Preserve previous validated, permitted configuration; if legacy transport becomes impermissible, stop affected capability instead of reverting to it. Explicit authorization required for installations, billing, account changes and production deployments.
+
+## Phase 3 current checkpoint
+Read-only source review and policy refresh completed in part; 18 synthetic contract checks passed. Full production fixtures, installed-device inventory, account compatibility and approved trial budget remain open. See [phase-3/READINESS.md](phase-3/READINESS.md). No promotion to Phase 4.

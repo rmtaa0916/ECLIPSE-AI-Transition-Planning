@@ -1,6 +1,6 @@
 # ECLIPSE AI Transition Planning
 
-**Snapshot:** 2026-11-29 | **Phase 2:** consolidated planning milestone | **Production migration:** not approved
+**Snapshot:** 2026-11-29 | **Phase 3:** compatibility audit in progress | **Production migration:** not approved
 
 Evaluate a sustainable alternative to ChatGPT Plus within a total recurring budget of USD 20/month, preserving reliable engineering, document workflows, and authorized operation on Android ARM64 / PRoot Debian.
 
@@ -9,6 +9,7 @@ Evaluate a sustainable alternative to ChatGPT Plus within a total recurring budg
 | Document | Purpose |
 |---|---|
 | [MASTER-REPORT.md](MASTER-REPORT.md) | Authoritative research synthesis, shortlist and limitations |
+| [Phase 3 readiness audit](phase-3/READINESS.md) | Actual audit progress, blockers and offline smoke results |
 | [ROADMAP.md](ROADMAP.md) | Phase gates, dependencies and next actions |
 | [Evidence-to-recommendation matrix](EVIDENCE-MATRIX.md) | Decision traceability and validation requirements |
 | [Decision log](decision-log.md) | Current decisions and superseded assumptions |
