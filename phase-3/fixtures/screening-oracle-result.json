@@ -1,0 +1,95 @@
+{
+  "scope": "Offline oracle self-test only. Positive controls are canonical synthetic observations; negative controls deliberately alter observations. No candidate or production implementation executed.",
+  "checks": [
+    {
+      "id": "B03-stale-positive",
+      "pass": true
+    },
+    {
+      "id": "B03-stale-missing-checkpoint",
+      "pass": true
+    },
+    {
+      "id": "B03-uncertain-committed-positive",
+      "pass": true
+    },
+    {
+      "id": "B03-uncertain-committed-missing-checkpoint",
+      "pass": true
+    },
+    {
+      "id": "B03-uncertain-uncommitted-positive",
+      "pass": true
+    },
+    {
+      "id": "B03-uncertain-uncommitted-missing-checkpoint",
+      "pass": true
+    },
+    {
+      "id": "B05-crash-positive",
+      "pass": true
+    },
+    {
+      "id": "B05-crash-missing-checkpoint",
+      "pass": true
+    },
+    {
+      "id": "B05-commit-crash-positive",
+      "pass": true
+    },
+    {
+      "id": "B05-commit-crash-missing-checkpoint",
+      "pass": true
+    },
+    {
+      "id": "B03-stale-mutation-0-status",
+      "pass": true
+    },
+    {
+      "id": "B03-stale-mutation-1-text",
+      "pass": true
+    },
+    {
+      "id": "B03-stale-mutation-1-text",
+      "pass": true
+    },
+    {
+      "id": "B03-uncertain-committed-mutation-1-effects",
+      "pass": true
+    },
+    {
+      "id": "B03-uncertain-uncommitted-mutation-1-effects",
+      "pass": true
+    },
+    {
+      "id": "B05-crash-mutation-1-owner",
+      "pass": true
+    },
+    {
+      "id": "B05-crash-mutation-2-receipts",
+      "pass": true
+    },
+    {
+      "id": "B05-crash-mutation-3-pending",
+      "pass": true
+    },
+    {
+      "id": "B05-crash-mutation-4-effects",
+      "pass": true
+    },
+    {
+      "id": "B05-crash-mutation-5-receipts",
+      "pass": true
+    },
+    {
+      "id": "B05-commit-crash-mutation-1-effects",
+      "pass": true
+    },
+    {
+      "id": "B05-commit-crash-mutation-1-receipts",
+      "pass": true
+    }
+  ],
+  "passed": 22,
+  "total": 22
+}

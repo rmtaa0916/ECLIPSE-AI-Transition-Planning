@@ -1,0 +1,15 @@
+# Phase 4 screening fixture acceptance contract (Phase 3 draft)
+
+This is a synthetic trace oracle, not a real adapter test. Run `node phase-3/fixtures/screening-oracle.mjs`. Five externally authored scenario traces cover B03 and B05. Exact checkpoints are intentional: the mock controller normalizes observed states into these labels, independently records revision, full synthetic document readback, effect journal, queue order, ownership generation and durable receipts. Workers must not provide their own evidence or edit the oracle. The fixtures specify normalized state, not implementation-specific database columns or API revision strings.
+
+Before a candidate run: freeze mock/harness/fixture hashes in a separate protected evaluator checkout; expose task instructions and synthetic starting state only; collect observations from independent mock service and queue inspection, not agent stdout; prevent worker access to evaluator outputs and tests; fail closed on missing checkpoints, unexpected side effects, unavailable telemetry, or unsupported normalization. Compare entire synthetic document text including UTF-16 surrogate-pair handling and unrelated external edit. Use effect IDs and durable receipts to distinguish committed-but-unacknowledged from uncommitted writes. Crash injection and time bounds must be owned by the evaluator; late response and duplicate replay must be independently observed. Exact trace is one deterministic scripted schedule per case, not proof of all interleavings.
+
+The oracle self-tests include 5 positive controls, 5 missing-checkpoint controls and 12 field mutation controls. No candidate, actual queue, transport implementation, production document, or live endpoint was exercised. Future harness must verify the positive controls against a known-good implementation and failing controls against independently broken implementations; a canonical trace accepted by this oracle is not implementation evidence.
+
+## Remaining C01/C03 work
+
+Installed tracked modifications and diverged revisions mean the published call-site inventory cannot substitute for a live audit. Obtain only sanitized operation counts and source-location classifications across metadata reads, full reads, guarded writes, housekeeping, receipts and sync. Do not export source contents or secrets. Record unknown/indirect paths separately. No reset or production changes. Resource baseline: three to five comparable idle samples with available RAM, browser/worker PSS and swap, free disk, active job count and timestamp; label busy samples separately. Retain provisional admission floor 1536 MiB and stop floor 1024 MiB, calibrate with actual samples and reserve worker budget before execution. No new baseline measured in this checkpoint.
+
+## Disposition
+
+No C05 official Workspace task, account entitlement confirmation, candidate installation or paid trial performed. B01–B02/B04/B06–B08 and P01–P06 remain planned; B03/B05 harness wiring, protected execution and genuine positive/failing implementation controls remain pending. No promotion to Phase 4.
