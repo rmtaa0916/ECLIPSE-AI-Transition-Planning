@@ -1,0 +1,18 @@
+observation_id	source_id	locator	paraphrased_firsthand_account	outcome	theme	independence_status
+P7-01	S063	HN lines 651–652	Switched to DeepSeek Harness; favorable Creator Mode experience; no workload detail	harness switch	T-migration	selected distinct passages; cross-pass dedup pending
+P7-02	S063	HN lines 657–659	Runs repeated local model/harness evaluations; OpenCode usually beats Oh My Pi in those tests; uses frontier orchestrator	hybrid	T-harness	selected distinct passages; cross-pass dedup pending
+P7-03	S064	HN lines 1469–1470	Replaced Claude Max with direct DeepSeek API this month; positive but duration and spend unclear	replacement reported	T-migration	selected distinct passages; cross-pass dedup pending
+P7-04	S064	HN lines 1473–1474	Moved over 80% of daily coding to Flash, low reported cost; privacy concern	partial migration	T-privacy	selected distinct passages; cross-pass dedup pending
+P7-05	S064	HN lines 1481–1482	Uses $10 Go, satisfied with DeepSeek quality	positive	T-quota	selected distinct passages; cross-pass dedup pending
+P7-06	S064	HN lines 1483–1484	Happy Go subscriber; no measured workload	positive	T-quota	selected distinct passages; cross-pass dedup pending
+P7-07	S064	HN lines 1485–1486	Noticed variance in Go and returned to direct DeepSeek	reversal	T-quality	selected distinct passages; cross-pass dedup pending
+P7-08	S064	HN lines 1840–1846	Reports direct DeepSeek can cost $3/day in own workload versus $20 OpenAI subscription covering month	counterexample	T-quota	selected distinct passages; cross-pass dedup pending
+P7-09	S065	Reddit OP, lines 17–21	Tests OpenCode and Pi on Android using PRoot Ubuntu; some agents need PRoot	feasibility	T-hardware	selected distinct passages; cross-pass dedup pending
+P7-10	S065	Reddit reply, lines 51–59	Runs Hermes as home gateway for months; unable to upgrade old gateway	maintenance difficulty	T-hardware	selected distinct passages; cross-pass dedup pending
+P7-11	S065	Reddit reply, lines 61–67	Reports using Antigravity, OpenCode and Rikkahub forks on Android; no reliability data	feasibility	T-hardware	selected distinct passages; cross-pass dedup pending
+P7-12	S066	Reddit OP, lines 21–52	Four-week Claude Pro trial, delegated to DeepSeek Go in week 3; reported cache 98.8%; total subscription cost above target	hybrid	T-quota	selected distinct passages; cross-pass dedup pending
+P7-13	S067	Reddit reply, lines 80–87	Reports Go slower than direct DeepSeek/OpenRouter; cannot compare intelligence	mixed	T-latency	selected distinct passages; cross-pass dedup pending
+P7-14	S067	Reddit reply, lines 89–95	Reports 2.8B tokens for EUR10 Command Code, slower than direct API but worthwhile	positive	T-quota	selected distinct passages; cross-pass dedup pending
+P7-15	S068	Reddit OP, lines 19–27	Suspected quota reduction, later attributed higher usage to VSCode client; returning to OpenCode restored normal limits	corrected attribution	T-harness	selected distinct passages; cross-pass dedup pending
+P7-16	S069	HN lines 633–634	Reports delivering three client apps with $0.15 DeepSeek API expenditure this month; work attribution and period unclear	positive	T-quota	selected distinct passages; cross-pass dedup pending
+P7-17	S069	HN lines 643–644	Reports code map, pipeline documentation and tests reduce redundant agent exploration	positive	T-bounded	selected distinct passages; cross-pass dedup pending
