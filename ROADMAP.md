@@ -38,3 +38,5 @@ Synthetic persistent B05 fixture: 16/16 local SQLite checks passed across four a
 B05 bounded SQLite reference: 20 nominal checks and 5 defect controls passed; deterministic repeat verified. Supersedes overlapping fork fixture checks. Protected evaluator and production-facing integration remain open.
 
 B05 concurrency reference: 25/25 nominal assertions across five repetitions, 3/3 mutation controls detected; evaluator and worker split into files. Enforced evaluator isolation and installed-device compatibility remain open.
+
+**Decision-focused redirect:** prioritize account/client compatibility, device preflight, protected task evaluation and allowance-per-accepted-task evidence over further generic queue simulations. Proposed staged A/B-first screening within the existing 16-run ceiling; see [decision-focused trial](phase-3/DECISION-FOCUSED-TRIAL.md). No promotion or purchase yet.

@@ -48,3 +48,6 @@ Replaced fork-based reference with fresh Python -I -S subprocesses and a four-se
 
 ## C04 — Concurrent ownership reference
 Separate evaluator and worker files; gated competing fresh subprocesses, SQLite transaction serialization, read-only state observations. 25/25 nominal checks (five repetitions of five invariants), 3/3 deliberately defective variants rejected. No evaluator import in worker. This is code separation, not security isolation: same OS identity, shared database access, cooperative worker. Recovery is explicitly commanded, not lease-expiry detection; effects and receipts are in one DB transaction, unlike external-effect tests. No production candidate or live service tested. See [evaluator](fixtures/concurrency/queue_evaluator.py) and [results](fixtures/concurrency/results.json). C01/C03/C05/C06 remain open.
+
+## Decision-focused redirect
+Pause expansion of synthetic engineering checks (121 recorded, not model benchmarks). See [decision-focused trial proposal](DECISION-FOCUSED-TRIAL.md) for current Go public evidence, A/B-first screening priority, allowance-per-accepted-task metrics, and remaining entry gates. Actual account, protected evaluator, current device preflight and Workspace capability remain unverified. No purchase or paid inference.
