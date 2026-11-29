@@ -1,0 +1,28 @@
+id	type	url	topic_from_prior_pass	verification_status	retrieval_date	duplicate_group	notes
+S001	Policy	https://opencode.ai/docs/console/go/	Go plan policy and compatibility	pending re-verification			
+S002	Policy	https://opencode.ai/console/go	Go pricing and allowances	pending re-verification			
+S003	Policy	https://commandcode.ai/pricing	Competing subscription	pending re-verification			
+S004	Forum	https://news.ycombinator.com/item?id=50366117	Broad developer agent setups and migration	pending re-verification			
+S005	Forum	https://news.ycombinator.com/item?id=50000488	DeepSeek planning versus implementation	pending re-verification			
+S006	Forum	https://www.reddit.com/r/DeepSeek/comments/1wtkl9s/37_billion_tokens_404_super_impressed_deepseek/	Reported orchestration and engineering benchmark	pending re-verification			
+S007	Forum	https://www.reddit.com/r/opencode/comments/1xkbiek/opencode_go_vs_command_code_goat_10month_which/	Competing subscriptions	pending re-verification			
+S008	Forum	https://www.reddit.com/r/opencode/comments/1xmdju9/planning_models_on_opencode_go_vs_command_code/	Planning models	pending re-verification			
+S009	Forum	https://www.reddit.com/r/CommandCode/comments/1xtsdqg/command_code_goat_or_opencode_go/	Competing subscriptions	pending re-verification			
+S010	Incident	https://github.com/anomalyco/opencode/issues/62319	Provider retries	pending re-verification			
+S011	Incident	https://github.com/anomalyco/opencode/issues/60391	Context retention	pending re-verification			
+S012	Incident	https://github.com/anomalyco/opencode/issues/62531	Interrupted compaction	pending re-verification			
+S013	Incident	https://github.com/anomalyco/opencode/issues/63449	Tool execution / compaction	pending re-verification			
+S014	Incident	https://github.com/anomalyco/opencode/issues/60394	Session compatibility	pending re-verification			
+S015	Incident	https://github.com/anomalyco/opencode/issues/51213	Duplicate recovery ownership	pending re-verification			
+S016	Incident	https://github.com/anomalyco/opencode/issues/64233	Stalled MCP operations	pending re-verification			
+S017	Incident	https://github.com/anomalyco/opencode/issues/54220	Related MCP timeout; potential duplicate	pending re-verification			
+S018	Incident	https://github.com/anomalyco/opencode/issues/46035	MCP process accumulation	pending re-verification			
+S019	Incident	https://github.com/anomalyco/opencode/issues/16729	Database and memory growth	pending re-verification			
+S020	Incident	https://github.com/anomalyco/opencode/issues/51761	Memory pressure	pending re-verification			
+S021	Incident	https://github.com/anomalyco/opencode/issues/12913	ARM64 subprocess lifecycle	pending re-verification			
+S022	Incident	https://github.com/anomalyco/opencode/issues/55459	Memory pressure crash	pending re-verification			
+S023	Incident	https://github.com/anomalyco/opencode/issues/51784	Recovery identity / environment	pending re-verification			
+S024	Project	https://github.com/eraseredraw/opencode-termux	Android compatibility candidate	pending re-verification			
+S025	Project	https://github.com/MeanderX/opencode-android	Android compatibility candidate	pending re-verification			
+S026	Project	https://github.com/Spectra010s/opencode-termux	Android compatibility candidate	pending re-verification			
+S027	Project	https://github.com/Astreele/opencode-android	Android compatibility candidate	pending re-verification			
