@@ -1,0 +1,25 @@
+{
+  "scope": "Local sandbox, synthetic SQLite persistence, not production or tablet.",
+  "sqlite": "3.46.1",
+  "nominal_passed": 20,
+  "nominal_total": 20,
+  "mutations_detected": 5,
+  "mutations_total": 5,
+  "mutations": [
+    "lifo",
+    "reuse-owner",
+    "accept-stale",
+    "forget-effect",
+    "duplicate-effect"
+  ],
+  "rerun_seconds": 3.966,
+  "rerun_byte_identical": true,
+  "source_sha256_local": "693ee04796d97ec5626120c42821fcf225bb673d18633d8fec4276053eef083f",
+  "full_result_sha256_local": "062ac18628e724475d966646b36a58458f10bb95892d1bb17755e2329c83a794",
+  "limitations": [
+    "No external service, concurrent adversarial worker, host power loss, or protected evaluator.",
+    "Four-second timeout is per worker; use overall external timeout.",
+    "Effect IDs simulate idempotency; no proof of exactly-once external writes.",
+    "Counts supersede overlapping 16-check predecessor; do not sum as independent cases."
+  ]
+}
