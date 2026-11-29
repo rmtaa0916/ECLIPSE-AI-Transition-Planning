@@ -1,0 +1,78 @@
+{
+  "scope": "Local sandbox SQLite fixture, not tablet or production; manually transcribed summary of observed run",
+  "passed": 16,
+  "total": 16,
+  "checks": [
+    {
+      "id": "crash-before-effect/after-death",
+      "pass": true
+    },
+    {
+      "id": "crash-before-effect/recovery-and-fifo",
+      "pass": true
+    },
+    {
+      "id": "crash-before-effect/stale-owner-rejected",
+      "pass": true
+    },
+    {
+      "id": "crash-before-effect/final-exactly-once",
+      "pass": true
+    },
+    {
+      "id": "crash-after-effect/after-death",
+      "pass": true
+    },
+    {
+      "id": "crash-after-effect/recovery-and-fifo",
+      "pass": true
+    },
+    {
+      "id": "crash-after-effect/stale-owner-rejected",
+      "pass": true
+    },
+    {
+      "id": "crash-after-effect/final-exactly-once",
+      "pass": true
+    },
+    {
+      "id": "crash-before-receipt-commit/after-death",
+      "pass": true
+    },
+    {
+      "id": "crash-before-receipt-commit/recovery-and-fifo",
+      "pass": true
+    },
+    {
+      "id": "crash-before-receipt-commit/stale-owner-rejected",
+      "pass": true
+    },
+    {
+      "id": "crash-before-receipt-commit/final-exactly-once",
+      "pass": true
+    },
+    {
+      "id": "crash-after-receipt/after-death",
+      "pass": true
+    },
+    {
+      "id": "crash-after-receipt/recovery-and-fifo",
+      "pass": true
+    },
+    {
+      "id": "crash-after-receipt/stale-owner-rejected",
+      "pass": true
+    },
+    {
+      "id": "crash-after-receipt/final-exactly-once",
+      "pass": true
+    }
+  ],
+  "sqlite": "3.46.1",
+  "limitations": [
+    "Initial fresh-interpreter subprocess runs exceeded tool timeouts and were not counted.",
+    "Forked child process execution passed; Python reported a multithreaded-fork warning. No bounded wait in final fixture; use an outer timeout.",
+    "Separate database effect table has a unique job ID; no proof of exactly-once external effects.",
+    "Not an independent protected evaluator or power loss test. No faulty SQLite variants executed."
+  ]
+}
