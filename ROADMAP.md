@@ -36,3 +36,5 @@ Screening reference harness: 5 nominal traces accepted, 7 intentionally faulty v
 Synthetic persistent B05 fixture: 16/16 local SQLite checks passed across four abrupt child-process exits. Clean bounded subprocess execution, faulty implementation controls, external effect semantics and production-facing evaluator still pending.
 
 B05 bounded SQLite reference: 20 nominal checks and 5 defect controls passed; deterministic repeat verified. Supersedes overlapping fork fixture checks. Protected evaluator and production-facing integration remain open.
+
+B05 concurrency reference: 25/25 nominal assertions across five repetitions, 3/3 mutation controls detected; evaluator and worker split into files. Enforced evaluator isolation and installed-device compatibility remain open.

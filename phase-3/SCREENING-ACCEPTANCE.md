@@ -22,3 +22,6 @@ Run `python phase-3/fixtures/sqlite-crash-fixture.py` with an external timeout o
 
 ## Bounded B05 reference checkpoint
 Run `timeout 20 python -I -S phase-3/fixtures/sqlite-bounded-fixture.py` on a comparable Linux host. Fresh subprocesses, independent read-only observation and four-second worker timeout; 20 nominal checks and five fault controls passed on two local runs, byte-identical JSON. LIFO, ownership reuse, stale completion, forgotten effect and duplicate effect were detected. Not a protected evaluator, real parallel race, or live provider test. Next isolate worker code from oracle, require real concurrency tests, and preserve independent results. Retain prior fixture for history, not cumulative independent coverage.
+
+## Concurrent ownership checkpoint
+Run `timeout 30 python -I -S phase-3/fixtures/concurrency/queue_evaluator.py` on a comparable Linux host. Five repetitions check exclusive claims, generation-fenced recovery, stale rejection, competing completion and FIFO receipt/effect equality. Three targeted mutants fail. Separate files do not protect the oracle from an adversarial worker under the same UID. Explicit recovery does not prove safe lease expiry; single-database atomic effects do not prove external exactly-once. Production integration and security sandbox are not validated.

@@ -1,0 +1,63 @@
+{
+  "sqlite": "3.46.1",
+  "nominal_passed": 25,
+  "nominal_total": 25,
+  "mutations_detected": 3,
+  "mutations_total": 3,
+  "nominal": [
+    {
+      "claim-exclusive": true,
+      "recovery-exclusive": true,
+      "stale-rejected": true,
+      "completion-exclusive": true,
+      "final-fifo": true
+    },
+    {
+      "claim-exclusive": true,
+      "recovery-exclusive": true,
+      "stale-rejected": true,
+      "completion-exclusive": true,
+      "final-fifo": true
+    },
+    {
+      "claim-exclusive": true,
+      "recovery-exclusive": true,
+      "stale-rejected": true,
+      "completion-exclusive": true,
+      "final-fifo": true
+    },
+    {
+      "claim-exclusive": true,
+      "recovery-exclusive": true,
+      "stale-rejected": true,
+      "completion-exclusive": true,
+      "final-fifo": true
+    },
+    {
+      "claim-exclusive": true,
+      "recovery-exclusive": true,
+      "stale-rejected": true,
+      "completion-exclusive": true,
+      "final-fifo": true
+    }
+  ],
+  "mutants": {
+    "steal-claim": {
+      "claim-exclusive": false
+    },
+    "unfenced-recovery": {
+      "claim-exclusive": true,
+      "recovery-exclusive": false
+    },
+    "unfenced-complete": {
+      "claim-exclusive": true,
+      "recovery-exclusive": true,
+      "stale-rejected": false
+    }
+  },
+  "rejected": {
+    "steal-claim": true,
+    "unfenced-recovery": true,
+    "unfenced-complete": true
+  }
+}
