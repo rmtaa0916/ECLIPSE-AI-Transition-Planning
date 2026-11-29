@@ -36,3 +36,6 @@ C01 partial (published call map and installed divergence confirmed, installed ca
 
 ## C04 — Screening oracle checkpoint
 Draft B03/B05 trace acceptance oracle authored independently of candidate implementations: five synthetic scenarios, 22/22 oracle self-controls passed (5 canonical positive, 5 missing checkpoint, 12 field mutations). See [screening acceptance contract](SCREENING-ACCEPTANCE.md) and [oracle](fixtures/screening-oracle.mjs). This is not an executed mock adapter, queue implementation, mutation test of production code, or protected evaluator yet. Do not combine its count with provider acceptance results. C01/C03 installed audit and comparable idle samples remain pending; C05/C06 unchanged. No production, account or billing changes.
+
+## C04 — Reference implementation controls
+Independent fixed-trace expectations exercised against synthetic in-memory document and queue implementations: 5/5 nominal reference traces accepted and 7/7 faulty variants rejected. Prior duplicate mutation labels corrected without changing the earlier recorded outcomes. See [reference harness](fixtures/screening-reference.mjs). No actual process crash, persistent database, production adapter or candidate worker was exercised. Protected evaluator, real durability and external observation still needed; C01/C03/C05/C06 unchanged.

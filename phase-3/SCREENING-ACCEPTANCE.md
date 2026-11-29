@@ -13,3 +13,6 @@ Installed tracked modifications and diverged revisions mean the published call-s
 ## Disposition
 
 No C05 official Workspace task, account entitlement confirmation, candidate installation or paid trial performed. B01–B02/B04/B06–B08 and P01–P06 remain planned; B03/B05 harness wiring, protected execution and genuine positive/failing implementation controls remain pending. No promotion to Phase 4.
+
+## Reference implementation checkpoint
+Run `node phase-3/fixtures/screening-reference.mjs`. The harness creates independent synthetic document/effect and queue objects and invokes operations before capturing state; the existing oracle supplies expected observations. Five normal traces passed; seven intentionally faulty variants rejected (revision bypass, unrelated tail clobber, blind retry, stale ownership generation, acceptance of stale response, duplicate receipt, forgotten committed effect). Previous duplicate control labels corrected. This is a deterministic in-memory simulation: restart is a method call, not a fresh process, and the worker/evaluator are not isolated. Actual SQLite persistence, crash injection, evaluator protection and candidate integrations remain untested.

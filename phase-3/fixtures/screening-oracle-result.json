@@ -42,54 +42,55 @@
       "pass": true
     },
     {
-      "id": "B03-stale-mutation-0-status",
+      "id": "B03-stale-mutation-0-0-status",
       "pass": true
     },
     {
-      "id": "B03-stale-mutation-1-text",
+      "id": "B03-stale-mutation-1-1-text",
       "pass": true
     },
     {
-      "id": "B03-stale-mutation-1-text",
+      "id": "B03-stale-mutation-2-1-text",
       "pass": true
     },
     {
-      "id": "B03-uncertain-committed-mutation-1-effects",
+      "id": "B03-uncertain-committed-mutation-3-1-effects",
       "pass": true
     },
     {
-      "id": "B03-uncertain-uncommitted-mutation-1-effects",
+      "id": "B03-uncertain-uncommitted-mutation-4-1-effects",
       "pass": true
     },
     {
-      "id": "B05-crash-mutation-1-owner",
+      "id": "B05-crash-mutation-5-1-owner",
       "pass": true
     },
     {
-      "id": "B05-crash-mutation-2-receipts",
+      "id": "B05-crash-mutation-6-2-receipts",
       "pass": true
     },
     {
-      "id": "B05-crash-mutation-3-pending",
+      "id": "B05-crash-mutation-7-3-pending",
       "pass": true
     },
     {
-      "id": "B05-crash-mutation-4-effects",
+      "id": "B05-crash-mutation-8-4-effects",
       "pass": true
     },
     {
-      "id": "B05-crash-mutation-5-receipts",
+      "id": "B05-crash-mutation-9-5-receipts",
       "pass": true
     },
     {
-      "id": "B05-commit-crash-mutation-1-effects",
+      "id": "B05-commit-crash-mutation-10-1-effects",
       "pass": true
     },
     {
-      "id": "B05-commit-crash-mutation-1-receipts",
+      "id": "B05-commit-crash-mutation-11-1-receipts",
       "pass": true
     }
   ],
   "passed": 22,
-  "total": 22
+  "total": 22,
+  "note": "Unique mutation labels corrected; historical outcome counts retained."
 }

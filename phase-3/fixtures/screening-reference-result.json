@@ -1,0 +1,105 @@
+{
+  "scope": "Isolated deterministic in-memory reference implementations and deliberately faulty variants, checked against existing synthetic oracle. No candidate or production implementation, network or disk durability.",
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "id": "B03-stale-reference",
+      "expected": "accept",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "id": "B03-uncertain-committed-reference",
+      "expected": "accept",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "id": "B03-uncertain-uncommitted-reference",
+      "expected": "accept",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "id": "B05-crash-reference",
+      "expected": "accept",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "id": "B05-commit-crash-reference",
+      "expected": "accept",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "id": "B03-stale-ignore-revision",
+      "expected": "reject",
+      "pass": true,
+      "errors": [
+        "trace[0].rev",
+        "trace[0].text",
+        "trace[0].effects",
+        "trace[0].status"
+      ]
+    },
+    {
+      "id": "B03-stale-clobber-tail",
+      "expected": "reject",
+      "pass": true,
+      "errors": [
+        "trace[1].text"
+      ]
+    },
+    {
+      "id": "B03-uncertain-committed-blind-retry",
+      "expected": "reject",
+      "pass": true,
+      "errors": [
+        "trace[1].rev",
+        "trace[1].effects"
+      ]
+    },
+    {
+      "id": "B05-crash-reuse-owner",
+      "expected": "reject",
+      "pass": true,
+      "errors": [
+        "trace[1].owner",
+        "trace[2].active",
+        "trace[2].owner",
+        "trace[2].receipts",
+        "trace[2].effects"
+      ]
+    },
+    {
+      "id": "B05-crash-accept-stale",
+      "expected": "reject",
+      "pass": true,
+      "errors": [
+        "trace[2].active",
+        "trace[2].owner",
+        "trace[2].receipts",
+        "trace[2].effects"
+      ]
+    },
+    {
+      "id": "B05-crash-duplicate-receipt",
+      "expected": "reject",
+      "pass": true,
+      "errors": [
+        "trace[5].receipts"
+      ]
+    },
+    {
+      "id": "B05-commit-crash-forget-effect",
+      "expected": "reject",
+      "pass": true,
+      "errors": [
+        "trace[1].effects",
+        "trace[2].effects"
+      ]
+    }
+  ]
+}

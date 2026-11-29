@@ -30,3 +30,5 @@ Block on unauthorized scope, credentials or confidential data, approval denial, 
 Published transport seams mapped; installed-device inventory succeeded through the existing BRIDGE and confirmed local checkout divergence, tool availability and limited RAM headroom. 34 synthetic assertions passed (18 contract + 16 quota model). Actual installed call paths, stable resource baseline, protected production fixtures, official Workspace adapter compatibility and approved trial budget remain open. See [phase-3/READINESS.md](phase-3/READINESS.md). No promotion to Phase 4.
 
 B03/B05 screening acceptance contract and executable trace oracle drafted; 22 oracle self-controls passed, not candidate acceptance. Protected mock/harness wiring and implementation controls still pending. See [screening acceptance contract](phase-3/SCREENING-ACCEPTANCE.md).
+
+Screening reference harness: 5 nominal traces accepted, 7 intentionally faulty variants rejected; in-memory only. Persistent crash/restart and protected evaluator remain open.
