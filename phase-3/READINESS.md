@@ -51,3 +51,6 @@ Separate evaluator and worker files; gated competing fresh subprocesses, SQLite 
 
 ## Decision-focused redirect
 Pause expansion of synthetic engineering checks (121 recorded, not model benchmarks). See [decision-focused trial proposal](DECISION-FOCUSED-TRIAL.md) for current Go public evidence, A/B-first screening priority, allowance-per-accepted-task metrics, and remaining entry gates. Actual account, protected evaluator, current device preflight and Workspace capability remain unverified. No purchase or paid inference.
+
+## Device preflight update
+Read-only live preflight completed: installed Codex version verified; disk adequate; three brief available-RAM samples below admission and stop thresholds. Do not start additional experimental workers. Idle baseline and actual Go authentication/compatibility remain pending. See decision-focused trial. No paid inference or production configuration changes.
