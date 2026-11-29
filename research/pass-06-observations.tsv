@@ -1,0 +1,22 @@
+observation_id	source_id	locator	paraphrased_firsthand_account	outcome	theme	independence_status
+P6-01	S041	thread author	Reverted to Codex/Claude after several trials; proxy feature only partially functional	reversal	T-completion	distinct within selected sample; cross-pass dedup pending
+P6-02	S041	comment near lines 226–228	Developer prefers DeepSeek cost/speed, says Claude better; reports success with precise prompts	mixed	T-bounded	distinct within selected sample; cross-pass dedup pending
+P6-03	S041	comment near lines 242–244	Uses Sol/Opus/DeepSeek; DeepSeek implementation sometimes passes review with fewer audits than Sonnet	hybrid	T-bounded	distinct within selected sample; cross-pass dedup pending
+P6-04	S042	thread author	Multiple codebases, $10/day direct API; seeks migration for data protection despite satisfactory service	migration intent	T-privacy	distinct within selected sample; cross-pass dedup pending
+P6-05	S043	first reply	Switched from Cursor over a month earlier; primarily DeepSeek and GLM, satisfied	replacement reported	T-migration	distinct within selected sample; cross-pass dedup pending
+P6-06	S043	second reply	Switched from Cursor; reports no missing capabilities	replacement reported	T-migration	distinct within selected sample; cross-pass dedup pending
+P6-07	S044	thread author	Used DeepSeek to finish project after Codex quota exhaustion; Pi and DeepSeek Harness	supplementation	T-quota	distinct within selected sample; cross-pass dedup pending
+P6-08	S044	reply near lines 52–56 and 287	Spec-based workflow with DeepSeek/GLM; moved away from heavy Claude consumption; later mentions Go	migration reported	T-bounded	distinct within selected sample; cross-pass dedup pending
+P6-09	S045	reply near lines 106–107	Cancelled former subscription after weeks of tests; $40 Go plan, server/mobile integration	replacement reported	T-migration	distinct within selected sample; cross-pass dedup pending
+P6-10	S045	reply near line 181	Retains both $20 subscriptions plus alternatives	hybrid	T-migration	distinct within selected sample; cross-pass dedup pending
+P6-11	S045	reply near lines 188–189	Switched from Anthropic then ChatGPT to several coding subscriptions	replacement reported	T-migration	distinct within selected sample; cross-pass dedup pending
+P6-12	S045	reply near line 198	Dropped both providers for personal projects in February and primary work in August; no use since September	replacement reported	T-migration	distinct within selected sample; cross-pass dedup pending
+P6-13	S045	reply near lines 228–230	Moved to Go after Claude account loss; tried Codex again, found limited coding benefit; prefers Go	migration/retrial	T-migration	distinct within selected sample; cross-pass dedup pending
+P6-14	S046	reply near lines 52–56	Uses DeepSeek for most tasks; reports design mistakes, wrong research and unresolved bugs	mixed	T-completion	distinct within selected sample; cross-pass dedup pending
+P6-15	S046	reply near line 83	Reports early stopping in research; insufficient workload specifics	negative	T-completion	distinct within selected sample; cross-pass dedup pending
+P6-16	S047	thread author	Four hours of slowdown and repeated overloaded errors	negative	T-latency	distinct within selected sample; cross-pass dedup pending
+P6-17	S047	reply near lines 89–91	Reported $4 spent of $10 direct API credit over three months; workload unclear	positive	T-quota	distinct within selected sample; cross-pass dedup pending
+P6-18	S048	reply near lines 46–53	First-week Go user, previous $30–40 OpenRouter spend; Flash worker/Pro planner; costly Gemini planner	early trial	T-quota	distinct within selected sample; cross-pass dedup pending
+P6-19	S048	reply near line 120	Repeated cancellations and returns; uses Hermes with Flash and metered fallback	reversal/hybrid	T-migration	distinct within selected sample; cross-pass dedup pending
+P6-20	S049	comment near line 1461	Reports department moved to Azure DeepSeek after same-task comparison; 75% cost reduction; unverified	replacement reported	T-migration	distinct within selected sample; cross-pass dedup pending
+P6-21	S050	reply near lines 910–917	Replaced Aider with OpenCode; local Qwen for fallback, slower than subscription models	harness replacement	T-hardware	distinct within selected sample; cross-pass dedup pending
