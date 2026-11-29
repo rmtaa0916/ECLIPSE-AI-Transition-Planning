@@ -1,25 +1,15 @@
-# Evidence protocol
+# Evidence and validation methodology — Phase 2
 
-For each screened source, retain canonical URL, retrieval date, report date, anonymous respondent identifier, firsthand status, provider, exact model and version, agent harness, operating system, project maturity, task, autonomy, duration, outcome, interventions, measured cost/latency, supporting artifacts, contradictory evidence, and duplicate group.
+The registry is an audit trail, not a representative survey. As of Pass 19: 237 distinct URL strings and 201 observations, drawn from 71 primary source IDs. Twelve URLs are search-result-only; 27 seed records topic-confirmed only. A record is not proof of truth, independence or reproducibility. Academic category mixes peer-reviewed work and preprints; access statuses and dataset overlap recorded. Preserve historical files, provenance and counterexamples.
 
-Use separate evidence classes: official policy; firsthand narrative; reproducible incident; controlled comparison; secondary commentary. Do not count marketing claims as firsthand observations. Do not infer population prevalence from issue counts, votes, or self-selected comments.
+## Evidence units and coding
+Use [research/codebook-v1.md](research/codebook-v1.md) for ten primary themes and distinguish new actionable mechanisms within existing themes. Record source URL/date, access status, relationship group, model/harness/provider version, task scope, duration, interventions, outcomes, actual cost vs estimate, artifact and contradiction where available. Use unknown rather than guess. Deduplicate accounts within and across threads when possible; do not publish handles or identify people unnecessarily. Distinguish report, observation, account, independent person and experiment. Group common datasets (e.g., AIDev S193/S195/S197/S198), related corporate programs and derivatives. Do not sum participant or task counts across overlapping studies.
 
-## Starting coverage (subjective, not saturation)
-- High (6): pricing, quotas, affordability, caching, latency, routine coding.
-- Moderate (6): context compaction, complex reasoning, unattended coding, competing subscriptions, failed migrations, mature infrastructure projects.
-- Low (3): complete Codex replacement, Android PRoot reliability, production Google Docs integration.
-- Unvalidated (1): ECLIPSE-specific benchmarks.
+## Quality grading
+Official policy establishes stated terms on date retrieved, not live entitlement or compliance. Full-text methods/results and public replication artifacts are stronger for methods than abstract-only results; note observational confounding, selection, author interests, test access, versions, uncertainty and failed attempts. Firsthand reports are unverified experiences; search snippets/topic-only records are leads. Avoid universal rankings or causal claims from unmatched tests. Distinguish estimated cost, billed amount, subscription usage, compute and labor.
 
-12/16 topics have high or moderate coverage under the earlier classification; this is not a measured saturation percentage.
+## Stopping and reopening
+Original collection targets (100–150 sources, 200 observations, 25 incidents) met, not formal saturation. Retrospective primary-code plateau after P9 is descriptive. No confirmed 3-batch saturation streak; complete respondent independence and independent coding unresolved. For new qualitative batches retain the original >=20 distinct relevant accounts, three consecutive batches without new major mechanisms as heuristic only. Do not chase a count. Reopen targeted research for concrete blockers, material changes in policy/version or contradictory outcomes, prioritize authoritative documents and independent replications, and update central documents at milestones. The earlier subjective 12/16 coverage is not a measured saturation percentage.
 
-## Next sampling priorities
-1. Full Codex replacements and unsuccessful migrations.
-2. Mature Python infrastructure repositories and unattended workflows.
-3. Alternative harnesses (Pi, Aider, direct API) and recovery semantics.
-4. Android ARM64 resource consumption and Google Docs tool reliability.
-
-## Proposed stopping rule
-- Maintain a deduplicated ledger; aim for 100–150 sources and 200 substantive accounts only insofar as available and useful.
-- Include counterexamples, negative cases and multiple communities.
-- Track genuinely new decision-critical themes in batches of 20 relevant accounts. Seek three consecutive batches with no major new failure mechanism; interpret cautiously, particularly across different workloads.
-- External qualitative evidence cannot establish actual ECLIPSE compatibility; require controlled benchmarks before migration.
+## Engineering validation
+Use [benchmark-plan.md](benchmark-plan.md) and [trial-protocol-v1.md](trial-protocol-v1.md). Freeze fixtures, versions, thresholds and budgets before testing. Randomized/reproducible order, fresh state, protected tests, all attempts, negative/positive controls; separate screening from confirmatory gates. No claims of statistical noninferiority. Use synthetic offline materials and approved live operations only when consistent with service terms. No production writes or confidential data. Publish sanitized results only.
