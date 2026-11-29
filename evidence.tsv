@@ -1,28 +1,41 @@
 id	type	url	topic_from_prior_pass	verification_status	retrieval_date	duplicate_group	notes
-S001	Policy	https://opencode.ai/docs/console/go/	Go plan policy and compatibility	pending re-verification			
-S002	Policy	https://opencode.ai/console/go	Go pricing and allowances	pending re-verification			
-S003	Policy	https://commandcode.ai/pricing	Competing subscription	pending re-verification			
-S004	Forum	https://news.ycombinator.com/item?id=50366117	Broad developer agent setups and migration	pending re-verification			
-S005	Forum	https://news.ycombinator.com/item?id=50000488	DeepSeek planning versus implementation	pending re-verification			
-S006	Forum	https://www.reddit.com/r/DeepSeek/comments/1wtkl9s/37_billion_tokens_404_super_impressed_deepseek/	Reported orchestration and engineering benchmark	pending re-verification			
-S007	Forum	https://www.reddit.com/r/opencode/comments/1xkbiek/opencode_go_vs_command_code_goat_10month_which/	Competing subscriptions	pending re-verification			
-S008	Forum	https://www.reddit.com/r/opencode/comments/1xmdju9/planning_models_on_opencode_go_vs_command_code/	Planning models	pending re-verification			
-S009	Forum	https://www.reddit.com/r/CommandCode/comments/1xtsdqg/command_code_goat_or_opencode_go/	Competing subscriptions	pending re-verification			
-S010	Incident	https://github.com/anomalyco/opencode/issues/62319	Provider retries	pending re-verification			
-S011	Incident	https://github.com/anomalyco/opencode/issues/60391	Context retention	pending re-verification			
-S012	Incident	https://github.com/anomalyco/opencode/issues/62531	Interrupted compaction	pending re-verification			
-S013	Incident	https://github.com/anomalyco/opencode/issues/63449	Tool execution / compaction	pending re-verification			
-S014	Incident	https://github.com/anomalyco/opencode/issues/60394	Session compatibility	pending re-verification			
-S015	Incident	https://github.com/anomalyco/opencode/issues/51213	Duplicate recovery ownership	pending re-verification			
-S016	Incident	https://github.com/anomalyco/opencode/issues/64233	Stalled MCP operations	pending re-verification			
-S017	Incident	https://github.com/anomalyco/opencode/issues/54220	Related MCP timeout; potential duplicate	pending re-verification			
-S018	Incident	https://github.com/anomalyco/opencode/issues/46035	MCP process accumulation	pending re-verification			
-S019	Incident	https://github.com/anomalyco/opencode/issues/16729	Database and memory growth	pending re-verification			
-S020	Incident	https://github.com/anomalyco/opencode/issues/51761	Memory pressure	pending re-verification			
-S021	Incident	https://github.com/anomalyco/opencode/issues/12913	ARM64 subprocess lifecycle	pending re-verification			
-S022	Incident	https://github.com/anomalyco/opencode/issues/55459	Memory pressure crash	pending re-verification			
-S023	Incident	https://github.com/anomalyco/opencode/issues/51784	Recovery identity / environment	pending re-verification			
-S024	Project	https://github.com/eraseredraw/opencode-termux	Android compatibility candidate	pending re-verification			
-S025	Project	https://github.com/MeanderX/opencode-android	Android compatibility candidate	pending re-verification			
-S026	Project	https://github.com/Spectra010s/opencode-termux	Android compatibility candidate	pending re-verification			
-S027	Project	https://github.com/Astreele/opencode-android	Android compatibility candidate	pending re-verification			
+S001	Policy	https://opencode.ai/docs/console/go/	Go plan policy and compatibility	source located; topic confirmed	2026-11-29		Official Go policy; coding traffic and supported clients including Pi and Codex; terms may change
+S002	Policy	https://opencode.ai/console/go	Go pricing and allowances	source located; topic confirmed	2026-11-29		Official pricing page confirms $10 Go and $40 Go Plus; model limits variable
+S003	Policy	https://commandcode.ai/pricing	Competing subscription	source located; topic confirmed	2026-11-29		Official pricing confirms $1 Go and $10 GOAT plus fees
+S004	Forum	https://news.ycombinator.com/item?id=50366117	Broad developer agent setups and migration	source located; topic confirmed	2026-11-29		Thread accessible; 718 comments shown; not exhaustively coded
+S005	Forum	https://news.ycombinator.com/item?id=50000488	DeepSeek planning versus implementation	source located; topic confirmed	2026-11-29		Thread accessible; mixed reports on direct API economics and quality
+S006	Forum	https://www.reddit.com/r/DeepSeek/comments/1wtkl9s/37_billion_tokens_404_super_impressed_deepseek/	Reported orchestration and engineering benchmark	source located; topic confirmed	2026-11-29		Author reports 37B tokens, $404, 233K requests and escalation; self-report; not Go plan
+S007	Forum	https://www.reddit.com/r/opencode/comments/1xkbiek/opencode_go_vs_command_code_goat_10month_which/	Competing subscriptions	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S008	Forum	https://www.reddit.com/r/opencode/comments/1xmdju9/planning_models_on_opencode_go_vs_command_code/	Planning models	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S009	Forum	https://www.reddit.com/r/CommandCode/comments/1xtsdqg/command_code_goat_or_opencode_go/	Competing subscriptions	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S010	Incident	https://github.com/anomalyco/opencode/issues/62319	Provider retries	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S011	Incident	https://github.com/anomalyco/opencode/issues/60391	Context retention	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S012	Incident	https://github.com/anomalyco/opencode/issues/62531	Interrupted compaction	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S013	Incident	https://github.com/anomalyco/opencode/issues/63449	Tool execution / compaction	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S014	Incident	https://github.com/anomalyco/opencode/issues/60394	Session compatibility	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S015	Incident	https://github.com/anomalyco/opencode/issues/51213	Duplicate recovery ownership	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S016	Incident	https://github.com/anomalyco/opencode/issues/64233	Stalled MCP operations	source located; topic confirmed	2026-11-29	G-timeout	Related to S017; shared timeout theme, root cause not independently established
+S017	Incident	https://github.com/anomalyco/opencode/issues/54220	Related MCP timeout; potential duplicate	source located; topic confirmed	2026-11-29	G-timeout	Related to S016; do not treat as independent confirmation of identical root cause
+S018	Incident	https://github.com/anomalyco/opencode/issues/46035	MCP process accumulation	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S019	Incident	https://github.com/anomalyco/opencode/issues/16729	Database and memory growth	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S020	Incident	https://github.com/anomalyco/opencode/issues/51761	Memory pressure	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S021	Incident	https://github.com/anomalyco/opencode/issues/12913	ARM64 subprocess lifecycle	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S022	Incident	https://github.com/anomalyco/opencode/issues/55459	Memory pressure crash	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S023	Incident	https://github.com/anomalyco/opencode/issues/51784	Recovery identity / environment	source located; topic confirmed	2026-11-29		Page and topic confirmed; report not independently reproduced
+S024	Project	https://github.com/eraseredraw/opencode-termux	Android compatibility candidate	source located; topic confirmed	2026-11-29		Community implementation, not device certification
+S025	Project	https://github.com/MeanderX/opencode-android	Android compatibility candidate	source located; topic confirmed	2026-11-29		Community implementation, not device certification
+S026	Project	https://github.com/Spectra010s/opencode-termux	Android compatibility candidate	source located; topic confirmed	2026-11-29		Community implementation, not device certification
+S027	Project	https://github.com/Astreele/opencode-android	Android compatibility candidate	source located; topic confirmed	2026-11-29		Community implementation, not device certification
+S028	Forum	https://www.reddit.com/r/codex/comments/1xpuzbk/has_anyone_moved_away_from_both_codex_and_claude/	Mixed migration experiences	source located; relevant narrative inspected	2026-11-29		Some favor DeepSeek for narrow implementation; others retain frontier models; no verified complete replacement
+S029	Forum	https://www.reddit.com/r/opencode/comments/1xog4os/considering_switching_from_opencode_go_to_claude/	Considering leaving Go	source located; relevant narrative inspected	2026-11-29		OP reports extensive use but exhaustion 2–3 days before renewal and dissatisfaction with understanding
+S030	Forum	https://www.reddit.com/r/opencode/comments/1xh0c39/opencode_go_isnt_lasting_me_the_month_which/	Backend quota exhaustion	source located; relevant narrative inspected	2026-11-29		OP reports Go not lasting the month on backend and long agent runs; comments include paid hybrid setups
+S031	Forum	https://www.reddit.com/r/opencode/comments/1x0e8np/how_to_fully_migrate_from_codex_to_opencode/	Harness migration friction	source located; relevant narrative inspected	2026-11-29		OP reports about 100 skills/tools to migrate; intent rather than completed migration
+S032	Forum	https://www.reddit.com/r/PiCodingAgent/comments/1vh4vkt/anyone_using_pi_with_opencode_go_hows_the_token/	Pi with Go	source located; relevant narrative inspected	2026-11-29		Positive usage anecdotes; no controlled head-to-head token test; quantization allegation unsupported
+S033	Forum	https://www.reddit.com/r/DeepSeek/comments/1wmthxj/want_to_switch_from_codex_to_deepseek_which/	Harness and model selection	source located; relevant narrative inspected	2026-11-29		Users discuss DSH/OpenCode and direct API; migration intent and self-reports
+S034	Forum	https://www.reddit.com/r/DeepSeek/comments/1tbsq0u/did_anyone_here_start_using_opencode_deepseek/	Migration and reversals	source located; relevant narrative inspected	2026-11-29		One user initially switched to Pro+Flash then resubscribed to Codex; other users report success or overengineering; older model era
+S035	Forum	https://news.ycombinator.com/item?id=48256953	Caching across harnesses	source located; relevant narrative inspected	2026-11-29		Commenter reports 39.1M cached vs 1.69M uncached tokens via Codex bridge; not controlled; May
+S036	Forum	https://www.reddit.com/r/PiCodingAgent/comments/1x2wuq4/im_new_to_pi_coming_from_opencode_and_others_for/	Harness memory comparison	source located; relevant narrative inspected	2026-11-29		OP reports OpenCode 1–1.5 GB/CLI vs Pi 300–500 MB; desktop self-report, not ARM64 controlled measurement
+S037	Forum	https://www.reddit.com/r/PiCodingAgent/comments/1tkujuz/just_left_opencode_for_pi_and_im_loving_it/	Pi performance migration	source located; relevant narrative inspected	2026-11-29		OP reports better tmux performance; replies note customization and sandboxing burdens
+S038	Forum	https://www.reddit.com/r/PiCodingAgent/comments/1uqfu08/struggling_with_pi/	Pi counterexample	source located; relevant narrative inspected	2026-11-29		OP reports MiniMax agent proceeding without approval and destructive reset; cause not established
+S039	Forum	https://www.reddit.com/r/DeepSeek/comments/1vq3i1j/people_who_moved_out_of_deepseek_where_did_you_go/	Go cancellation after two days	source located; relevant narrative inspected	2026-11-29	G-cancel-aug	OP describes design-plan-implement workflow and failed requests; likely same reporter as S040
+S040	Forum	https://www.reddit.com/r/opencode/comments/1vq2gn0/goodbye_opencode_go/	Historical quota shock and cancellation	source located; relevant narrative inspected	2026-11-29	G-cancel-aug	Comment repeats two-day cancellation from S039; count respondent once; quota figures historical
