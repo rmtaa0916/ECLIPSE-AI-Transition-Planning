@@ -22,3 +22,6 @@ For each accepted engineering task include all attempted inference, repairs, hum
 
 ## Decision now
 Prioritize existing-harness compatibility, actual account and device preflight, and measured task-level performance. No Phase 4 paid run, migration, account setting changes, purchase or installation authorized by this document. Existing protocol remains proposed; approve budget and freeze exact versions and protected test fixtures before trial.
+
+## Complementary chat option
+Evaluate [OpenCode Go + ChatGPT Go + free Gemini](COMPLEMENTARY-SUBSCRIPTIONS.md) against the free-chat stack and actual local Plus billing. PHP 300 ChatGPT Go is secondary-source evidence only; app and scheduler parity must be verified. No purchase or downgrade.
