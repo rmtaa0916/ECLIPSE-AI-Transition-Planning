@@ -1,0 +1,71 @@
+{
+  "scope": "isolated JavaScript runtime; in-memory synthetic shared daily quota ledger only",
+  "passed": 16,
+  "total": 16,
+  "results": [
+    {
+      "name": "Q01 missing telemetry blocks",
+      "status": "PASS"
+    },
+    {
+      "name": "Q02 shared streams reserve atomically",
+      "status": "PASS"
+    },
+    {
+      "name": "Q03 write counts against same daily ceiling",
+      "status": "PASS"
+    },
+    {
+      "name": "Q04 duplicate in-flight ID blocks",
+      "status": "PASS"
+    },
+    {
+      "name": "Q05 settlement once; unknown id rejects",
+      "status": "PASS"
+    },
+    {
+      "name": "Q06 uncertain outcome still charged",
+      "status": "PASS"
+    },
+    {
+      "name": "Q07 no invalid/negative units",
+      "status": "PASS"
+    },
+    {
+      "name": "Q08 multiunit operation reserved",
+      "status": "PASS"
+    },
+    {
+      "name": "Q09 shared backoff gates both streams",
+      "status": "PASS"
+    },
+    {
+      "name": "Q10 backoff cannot shorten",
+      "status": "PASS"
+    },
+    {
+      "name": "Q11 stale telemetry cannot reduce same-period usage",
+      "status": "PASS"
+    },
+    {
+      "name": "Q12 period transition blocks while requests pending",
+      "status": "PASS"
+    },
+    {
+      "name": "Q13 stale prior period rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Q14 provider usage above reserve blocks",
+      "status": "PASS"
+    },
+    {
+      "name": "Q15 malformed telemetry and clock block",
+      "status": "PASS"
+    },
+    {
+      "name": "Q16 negative control detects overspend",
+      "status": "PASS"
+    }
+  ]
+}

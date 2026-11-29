@@ -26,6 +26,6 @@ Evaluate a sustainable alternative to ChatGPT Plus within a total recurring budg
 - Preserve the existing controller, queue, ownership, receipts and resource protections. Compare current Codex baseline with Codex CLI, Pi and OpenCode using a matched inexpensive supported coding model.
 - Prioritize the official Google Workspace MCP/CLI compatibility and policy audit; change the adapter only if justified. Account availability and Android compatibility are untested.
 - Test free general chat/productivity separately; do not assume a coding subscription replaces document, email, research or scheduling capabilities.
-- No paid purchases, software installations, production edits or live experiments in this milestone.
+- Read-only installed-device inventory verified via existing BRIDGE; 34 offline synthetic assertions passed. No paid inference, installations or production code/configuration edits. Official Workspace adapter and candidate execution remain untested.
 
 Research is sufficiently developed to justify a controlled trial, not to justify cancellation of an existing subscription. See the roadmap for entry gates. The repository is public: never publish credentials, private documents, personal identifiers or confidential research data.
